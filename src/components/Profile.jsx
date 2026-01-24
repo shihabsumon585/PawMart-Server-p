@@ -14,7 +14,7 @@ const Profile = () => {
   useEffect(() => {
     if (!user?.email) return;
 
-    fetch(`http://localhost:5000/users/${user?.email}`)
+    fetch(`https://paw-mart-server-bay.vercel.app/users/${user?.email}`)
       .then(res => res.json())
       .then(data => setUserInfo(data))
       .catch(error => console.log(error));
@@ -28,6 +28,7 @@ const Profile = () => {
 
     const updatedInfo = {
       name: form.name.value || "",
+      email: user?.email || "",
       photo: form.photo.value || "",
       contact: form.contact.value || "",
       address: form.address.value || ""
@@ -36,7 +37,7 @@ const Profile = () => {
     const id = userInfo?._id;
 
 
-    const res = await fetch(`http://localhost:5000/users/${id}`, {
+    const res = await fetch(`https://paw-mart-server-bay.vercel.app/users/${id}`, {
       method: "PATCH",
       headers: {
         "Content-Type": "application/json",
@@ -44,8 +45,8 @@ const Profile = () => {
       body: JSON.stringify(updatedInfo),
     })
     const data = await res.json();
-    setUserInfo(data);
-
+    setUserInfo(updatedInfo);
+    setIsEditing(false);
 
 
     // const updateList = myDatas.map(myData => myData._id == id ? { ...myData, ...updatedInfo } : myData)
@@ -82,7 +83,7 @@ const Profile = () => {
             <input
               type="text"
               name="photo"
-              value={userInfo?.photo}
+              defaultValue={userInfo?.photo}
               placeholder="Add image URL"
               className="input input-bordered w-full"
             />
@@ -142,7 +143,7 @@ const Profile = () => {
               <input
                 type="text"
                 name="address"
-                value={userInfo?.address}
+                defaultValue={userInfo?.address}
                 placeholder="Add your address"
                 className="input input-bordered w-full"
               />

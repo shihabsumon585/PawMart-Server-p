@@ -15,25 +15,30 @@ const CategorySection = () => {
     ];
 
     useEffect(() => {
-        fetch("http://localhost:5000/listing")
+        fetch("https://paw-mart-server-bay.vercel.app/listing")
             .then(res => res.json())
             .then(data => setServices(data))
             .catch(error => console.log(error));
     }, []);
 
     const handleCategory = async (category) => {
-        const res = await fetch(`http://localhost:5000/category-filtered-product/${category}`);
+        const res = await fetch(`https://paw-mart-server-bay.vercel.app/category-filtered-product/${category}`);
         const data = await res.json();
         console.log(data);
     }
 
     return (
-        <div className=' pt-2 rounded-4xl pb-6'>
+        <div className=' pt-2 rounded-4xl '>
             <div className="container mx-auto px-4 pb-16 ">
-                <h2 className="text-4xl text-center text-primary font-bold my-10">
-                    Category Section
-                </h2>
-                
+                <div className="text-center mb-14">
+                    <h2 className="text-3xl md:text-4xl font-bold text-base-content">
+                        Explore Our <span className="text-accent">Categories</span>
+                    </h2>
+                    <p className="mt-4 text-base-content/70 max-w-2xl mx-auto">
+                        Browse through a variety of products to find everything your pets need, from food to toys and accessories.
+                    </p>
+                </div>
+
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                     {categories?.map((cat) => (
                         <div
@@ -62,10 +67,18 @@ const CategorySection = () => {
             </div>
 
 
-            <div className=''>
-                <h1 className='text-4xl text-center text-primary font-bold my-10'>Recent Listings</h1>
+            <div className='mt-20'>
 
-                <div className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 overflow-x-hidden gap-6 mx-auto'>
+                <div className="text-center mb-14">
+                    <h2 className="text-3xl md:text-4xl font-bold text-base-content">
+                        Check Out Our <span className="text-accent">Recent Listings</span>
+                    </h2>
+                    <p className="mt-4 text-base-content/70 max-w-2xl mx-auto">
+                        Explore the latest products added to PawMart and never miss out on trending items for your pets.
+                    </p>
+                </div>
+
+                <div className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 overflow-x-hidden gap-6 mx-auto'>
                     {
                         services?.slice(0, 6).map(service => (
                             <ServicesCard key={service._id} service={service}></ServicesCard>

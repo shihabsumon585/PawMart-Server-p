@@ -5,10 +5,12 @@ const About = () => {
     return (
         <section className="font-roboto dark:bg-black text-gray-800 dark:text-gray-100">
             <title>About</title>
-            {/* Hero Section */}
-            <div className="bg-accent text-white py-16 px-4 text-center">
-                <h1 className="text-4xl md:text-5xl font-bold mb-4">About PawMart</h1>
-                <p className="max-w-2xl mx-auto text-lg opacity-90">
+            
+            <div className="text-center my-14">
+                <h2 className="text-3xl md:text-4xl font-bold text-base-content">
+                    About <span className="text-accent">PawMart</span>
+                </h2>
+                <p className="mt-4 text-base-content/70 max-w-2xl mx-auto">
                     PawMart is your trusted online destination for premium pet products and care essentials.
                 </p>
             </div>

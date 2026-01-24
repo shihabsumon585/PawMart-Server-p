@@ -5,7 +5,7 @@ PawMart is a community-driven platform where pet owners, breeders, and shops can
 
 
 Live Website Link Client-side: https://pet-care-in-winter-22ce3.web.app/
-Live Website Link Server-side: http://localhost:5000/
+Live Website Link Server-side: https://paw-mart-server-bay.vercel.app/
 
 
 KEY FEATURES:

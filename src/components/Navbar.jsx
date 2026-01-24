@@ -68,7 +68,7 @@ const Navbar = () => {
                 </div>
 
                 <img className="w-16" src={logoImg} alt="logo" />
-                <h1 className="ml-2 text-2xl font-bold text-primary">PawMart</h1>
+                <h1 className="ml-2 text-2xl font-bold text-primary">Paw<span className="text-accent">Mart</span></h1>
             </div>
 
             {/* CENTER */}

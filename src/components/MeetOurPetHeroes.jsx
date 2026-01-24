@@ -1,30 +1,30 @@
 import React from "react";
 
 const vets = [
-  {
-    "vetId": 1,
-    "name": "Dr. Sarah Ahmed",
-    "speciality": "Canine & Feline Medicine",
-    "experience": "10 years",
-    "image": "https://i.ibb.co.com/mCv26j3F/e9cbba2b-bb90-491d-a00b-b15112fb480c.jpg",
-    "bio": "Dr. Sarah specializes in preventive care and advanced treatment for dogs and cats, ensuring your pets are always healthy."
-  },
-  {
-    "vetId": 2,
-    "name": "Dr. Imran Hossain",
-    "speciality": "Surgery & Emergency Care",
-    "experience": "8 years",
-    "image": "https://i.ibb.co.com/tw4R0ckK/Lou-Ivanovic-MD-FACC.jpg",
-    "bio": "Dr. Imran is an expert in surgical procedures and emergency treatments for pets, providing safe and effective care."
-  },
-  {
-    "vetId": 3,
-    "name": "Dr. Farzana Yasmin",
-    "speciality": "Nutrition & Behavioral Therapy",
-    "experience": "7 years",
-    "image": "https://i.ibb.co.com/b5Xtr1yy/77dec56d3f345a9f2c2cfe0a4bee60dd.jpg",
-    "bio": "Dr. Farzana focuses on pet nutrition and behavioral therapy, helping pets stay fit, happy, and mentally healthy."
-  }
+    {
+        "vetId": 1,
+        "name": "Dr. Sarah Ahmed",
+        "speciality": "Canine & Feline Medicine",
+        "experience": "10 years",
+        "image": "https://i.ibb.co.com/mCv26j3F/e9cbba2b-bb90-491d-a00b-b15112fb480c.jpg",
+        "bio": "Dr. Sarah specializes in preventive care and advanced treatment for dogs and cats, ensuring your pets are always healthy."
+    },
+    {
+        "vetId": 2,
+        "name": "Dr. Imran Hossain",
+        "speciality": "Surgery & Emergency Care",
+        "experience": "8 years",
+        "image": "https://i.ibb.co.com/tw4R0ckK/Lou-Ivanovic-MD-FACC.jpg",
+        "bio": "Dr. Imran is an expert in surgical procedures and emergency treatments for pets, providing safe and effective care."
+    },
+    {
+        "vetId": 3,
+        "name": "Dr. Farzana Yasmin",
+        "speciality": "Nutrition & Behavioral Therapy",
+        "experience": "7 years",
+        "image": "https://i.ibb.co.com/b5Xtr1yy/77dec56d3f345a9f2c2cfe0a4bee60dd.jpg",
+        "bio": "Dr. Farzana focuses on pet nutrition and behavioral therapy, helping pets stay fit, happy, and mentally healthy."
+    }
 ]
 
 
@@ -32,9 +32,14 @@ const MeetOurPetHeroes = () => {
     return (
         <section className="pb-16 ">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <h2 className="text-4xl text-center text-primary font-bold my-10">
-                    Meet Our Pet Heroes
-                </h2>
+                <div className="text-center mb-14">
+                    <h2 className="text-3xl md:text-4xl font-bold text-base-content">
+                        Meet Our <span className="text-accent">Pet Heroes</span>
+                    </h2>
+                    <p className="mt-4 text-base-content/70 max-w-2xl mx-auto">
+                        Discover the stories of our amazing pets and the people who care for them, inspiring love and joy every day.
+                    </p>
+                </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 overflow-x-hidden gap-6">
                     {vets.map(vet => (

@@ -7,7 +7,7 @@ const PetsSupplies = () => {
     const [searchText, setSearchText] = useState("");
 
     useEffect(() => {
-        fetch("http://localhost:5000/listing")
+        fetch("https://paw-mart-server-bay.vercel.app/listing")
             .then(res => res.json())
             .then(data => setData(data))
             .catch(error => console.log(error));
@@ -16,7 +16,19 @@ const PetsSupplies = () => {
     return (
         <div>
             <title>Pets & Supplies</title>
-            <h1 className='text-center text-2xl font-bold my-10'>All Services</h1>
+
+            <div className="text-center my-14">
+                <h2 className="text-3xl md:text-4xl font-bold text-base-content">
+                    All Services in <span className="text-accent">PawMart</span>
+                </h2>
+                <p className="mt-4 text-base-content/70 max-w-2xl mx-auto">
+                    Explore the all products added to PawMart and never miss out on trending items for your pets.
+                </p>
+            </div>
+
+            <h2 className="text-3xl md:text-4xl font-bold text-base-content my-10 text-center">
+                 <span className="text-accent"></span>
+            </h2>
 
             {/* Search + Category Filter */}
             <div className="flex justify-between mb-6">

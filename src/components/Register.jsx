@@ -40,7 +40,7 @@ const Register = () => {
                     "password": password || ""
                 }
 
-                fetch("http://localhost:5000/users", {
+                fetch("https://paw-mart-server-bay.vercel.app/users", {
                     method: "POST",
                     headers: {
                         "Content-type": "application/json"

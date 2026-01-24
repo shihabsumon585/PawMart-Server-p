@@ -15,9 +15,15 @@ const Contact = () => {
             <title>Contact</title>
             <div className="max-w-6xl mx-auto">
                 {/* Heading */}
-                <div className="text-center mb-12">
-                    <h1 className="text-4xl font-bold text-primary mb-2">Contact Us</h1>
-                    <p className="">We'd love to hear from you. Reach out to us anytime!</p>
+                
+
+                <div className="text-center mb-14">
+                    <h2 className="text-3xl md:text-4xl font-bold text-base-content">
+                        Contact <span className="text-accent">PawMart</span>
+                    </h2>
+                    <p className="mt-4 text-base-content/70 max-w-2xl mx-auto">
+                        We'd love to hear from you. Reach out to us anytime!
+                    </p>
                 </div>
 
                 {/* Contact Info Cards */}

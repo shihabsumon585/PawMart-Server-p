@@ -16,9 +16,14 @@ const Blog = () => {
     <section className="font-roboto dark:bg-gray-900 py-16 px-4">
       <div className="max-w-6xl mx-auto">
         {/* Heading */}
-        <div className="text-center mb-12">
-          <h1 className="text-4xl font-bold text-primary mb-2">PawMart Blog</h1>
-          <p className="text-gray-600 dark:text-gray-300">Insights, tips, and guides for pet lovers.</p>
+        
+        <div className="text-center mb-14">
+          <h2 className="text-3xl md:text-4xl font-bold text-base-content">
+            Blog About <span className="text-accent">PawMart</span>
+          </h2>
+          <p className="mt-4 text-base-content/70 max-w-2xl mx-auto">
+            Insights, tips, and guides for pet lovers.
+          </p>
         </div>
 
         {/* Blog Cards */}

@@ -2,13 +2,18 @@ import React from 'react';
 
 const TermsAndConditions = () => {
     return (
-        <section className="font-roboto  min-h-screen py-10 px-4">
+        <section className="font-roboto  min-h-screen  px-4">
             <div className="max-w-5xl mx-auto">
-                <h1 className="text-4xl font-bold text-primary text-center mb-8">Terms & Conditions</h1>
+                
 
-                <p className="text-gray-500  mb-6">
-                    Welcome to PawMart! By accessing or using our website, services, and products, you agree to comply with and be bound by the following terms and conditions. Please read them carefully.
-                </p>
+                <div className="text-center my-14">
+                    <h2 className="text-3xl md:text-4xl font-bold text-base-content">
+                        Terms & Condition in <span className="text-accent">PawMart</span>
+                    </h2>
+                    <p className="mt-4 text-base-content/70 max-w-2xl mx-auto">
+                        Welcome to PawMart! By accessing or using our website, services, and products, you agree to comply with and be bound by the following terms and conditions. Please read them carefully.
+                    </p>
+                </div>
 
                 <h2 className="text-2xl font-semibold text-accent mt-6 mb-3">1. Use of Website</h2>
                 <p className="text-gray-500 dark:text-gray-300 mb-4">

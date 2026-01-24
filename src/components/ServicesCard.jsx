@@ -4,7 +4,7 @@ import { Link } from 'react-router';
 
 const ServicesCard = ({ service }) => {
     return (
-        <div className="card p-2 w-full shadow-sm space-y-4">
+        <div className="card border border-gray-200 w-full shadow-sm space-y-4">
             <figure>
                 <img
                     className='w-full h-[200px] object-cover'
@@ -16,9 +16,13 @@ const ServicesCard = ({ service }) => {
                 <p className=' flex items-center gap-1'> <FaLocationDot></FaLocationDot> {service?.location}</p>
                 <div >
                     <div className='flex justify-between  font-semibold'>
-                        <p className='px-3 py-1 rounded-full '>Price: {service?.price} $</p>
-                        <p className={`px-3 py-1 rounded-full dark:text-white dark:bg-yellow`}>Category: {service?.category}</p>
+                        <p className={`px-3 py-1 rounded    -full dark:text-white dark:bg-yellow`}>Category: {service?.category}</p>
+                        <p className='px-3 py-1 rounded-full '>{service?.price && `Price: ${service?.price} $`} </p>
                     </div>
+                </div>
+                <div className='flex justify-between  font-semibold'>
+                    {/* <p className={`px-3 py-1 rounded-full dark:text-white dark:bg-yellow`}>{service?.description}</p> */}
+                    {/* <p className='px-3 py-1 rounded-full '>{service?.price && `Price: ${service?.price} $`} </p> */}
                 </div>
                 <div className="card-actions justify-end">
                     <Link to={`/listing-details/${service?._id}`} className="btn bg-accent w-full">View Details</Link>
